@@ -1125,6 +1125,20 @@ p {
 }
 
 
+.contact-emails {
+
+    margin-top: 20px;
+
+}
+
+
+.contact-emails a {
+
+    color: var(--accent);
+
+}
+
+
 .contact-buttons {
 
     display: flex;
